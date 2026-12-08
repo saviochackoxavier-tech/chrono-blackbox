@@ -1,0 +1,17 @@
+{
+  "name": "ChronoBlackbox.QuantumCore",
+  "rootNamespace": "ChronoBlackbox.QuantumCore",
+  "references": [
+    "ChronoBlackbox.Core",
+    "ChronoBlackbox.Forensics"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

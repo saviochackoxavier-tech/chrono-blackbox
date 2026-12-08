@@ -1,0 +1,2 @@
+# Python 3.9+ stdlib only (json, hashlib, math, pathlib, http.server)
+# Zero third-party Python packages required.

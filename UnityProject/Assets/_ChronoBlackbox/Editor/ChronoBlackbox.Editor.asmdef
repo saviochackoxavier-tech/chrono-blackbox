@@ -1,0 +1,20 @@
+{
+  "name": "ChronoBlackbox.Editor",
+  "rootNamespace": "ChronoBlackbox.Editor",
+  "references": [
+    "ChronoBlackbox.Core",
+    "ChronoBlackbox.Forensics",
+    "ChronoBlackbox.QuantumCore"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

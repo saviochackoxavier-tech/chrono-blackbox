@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHRONO-BLACKBOX // Engine A Vault</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, -apple-system, sans-serif; }
+    body { margin: 0; background: #090d12; color: #dbe7f3; padding: 14px; }
+    header { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+    h1 { font-size: 16px; margin: 0; letter-spacing: 0.08em; color: #38bdf8; }
+    .controls { display: flex; flex-wrap: wrap; gap: 6px; }
+    button, label.btn { background: #162231; color: #dbe7f3; border: 1px solid #2b415a; padding: 6px 10px; border-radius: 4px; cursor: pointer; font-size: 12px; }
+    button:hover, label.btn:hover { background: #1f3044; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+    .panel { background: #0f1620; border: 1px solid #1e2d3d; border-radius: 6px; padding: 10px; }
+    canvas { width: 100%; height: auto; display: block; border-radius: 4px; background: #0e131b; }
+    .kv { display: grid; grid-template-columns: 140px 1fr; gap: 4px 8px; font-size: 12px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, monospace; word-break: break-all; }
+    .badge { padding: 2px 6px; border-radius: 3px; font-weight: 600; display: inline-block; }
+    .ok { background: #064e3b; color: #6ee7b7; }
+    .err { background: #7f1d1d; color: #fca5a5; }
+    table { width: 100%; border-collapse: collapse; font-size: 11px; margin-top: 8px; }
+    th, td { text-align: left; padding: 4px 6px; border-bottom: 1px solid #1b2838; }
+    .tamper-row { background: rgba(239, 68, 68, 0.2); }
+  </style>
+  <script type="module" src="./vault.js"></script>
+</head>
+<body>
+  <header>
+    <h1>CHRONO-BLACKBOX // ENGINE A (WEB RUNTIME)</h1>
+    <div class="controls">
+      <button id="btn-play">Play / Pause</button>
+      <button id="btn-step">Step Tick</button>
+      <button id="btn-reset">Reset</button>
+      <button id="btn-tamper">Toggle Probe</button>
+      <button id="btn-export">Export relic_seed.json</button>
+      <label class="btn">Load JSON<input id="file-input" type="file" accept=".json" hidden /></label>
+    </div>
+  </header>
+
+  <div class="grid">
+    <div class="panel">
+      <canvas id="arena-2d" width="540" height="320"></canvas>
+    </div>
+    <div class="panel">
+      <canvas id="arena-3d" width="540" height="320"></canvas>
+    </div>
+  </div>
+
+  <div class="grid" style="margin-top: 12px;">
+    <div class="panel">
+      <div class="kv">
+        <span>Tick:</span><span id="stat-tick" class="mono">0 / 200</span>
+        <span>Integrity:</span><span id="stat-integrity" class="mono">100.0%</span>
+        <span>Outcome:</span><span id="stat-outcome" class="mono">-</span>
+        <span>Intercepts:</span><span id="stat-intercepts" class="mono">0</span>
+        <span>Forensic Chain:</span><span id="stat-chain" class="badge">-</span>
+        <span>Chain Root:</span><span id="stat-root" class="mono">-</span>
+        <span>Final State Hash:</span><span id="stat-statehash" class="mono">-</span>
+      </div>
+    </div>
+    <div class="panel">
+      <table>
+        <thead><tr><th>Seq</th><th>Tick</th><th>Actor</th><th>Event</th><th>Payload</th><th>Hash</th></tr></thead>
+        <tbody id="log-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

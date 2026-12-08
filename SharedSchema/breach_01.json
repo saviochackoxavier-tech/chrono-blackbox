@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "1.0.0",
+  "scenarioId": "breach_01",
+  "title": "Vault Alpha-01 Intercept Breach",
+  "tickRateHz": 20,
+  "durationSeconds": 10.0,
+  "totalTicks": 200,
+  "rngSeed": 133742,
+  "vaultBounds": {
+    "minX": -10.0,
+    "maxX": 10.0,
+    "minZ": -6.0,
+    "maxZ": 6.0
+  },
+  "corePosition": {
+    "x": 0.0,
+    "y": 0.5,
+    "z": 0.0
+  },
+  "coreRadius": 1.25,
+  "maxIntegrity": 100.0,
+  "genesisHash": "792bebea785021b9fd8e862b0c254655154847fd5b6fe45cdac42d6d22b50a97",
+  "agents": [
+    {
+      "actorId": "inv-01",
+      "role": "Investigator",
+      "startX": -2.0,
+      "startZ": 0.0,
+      "moveSpeed": 4.0,
+      "colliderRadius": 0.45,
+      "phaseCooldownTicks": 20,
+      "shieldDurationTicks": 30,
+      "empRadius": 3.5
+    },
+    {
+      "actorId": "ghost-01",
+      "role": "Ghost",
+      "startX": -8.0,
+      "startZ": 0.0,
+      "moveSpeed": 4.5,
+      "colliderRadius": 0.45,
+      "phaseCooldownTicks": 30,
+      "shieldDurationTicks": 20,
+      "empRadius": 2.0
+    },
+    {
+      "actorId": "sent-01",
+      "role": "Sentinel",
+      "startX": 3.0,
+      "startZ": 2.5,
+      "moveSpeed": 2.5,
+      "colliderRadius": 0.5,
+      "phaseCooldownTicks": 0,
+      "shieldDurationTicks": 40,
+      "empRadius": 3.0
+    }
+  ],
+  "hazards": [
+    {
+      "hazardId": "hz-laser-01",
+      "x": -4.0,
+      "z": 0.0,
+      "radius": 1.2,
+      "activeFromTick": 20,
+      "activeToTick": 120
+    }
+  ],
+  "commandTimeline": [
+    {
+      "tick": 0,
+      "actorId": "ghost-01",
+      "action": "Move",
+      "dirX": 1.0,
+      "dirZ": 0.0
+    },
+    {
+      "tick": 20,
+      "actorId": "inv-01",
+      "action": "Move",
+      "dirX": -1.0,
+      "dirZ": 0.0
+    },
+    {
+      "tick": 45,
+      "actorId": "inv-01",
+      "action": "Shield",
+      "dirX": 0.0,
+      "dirZ": 0.0
+    },
+    {
+      "tick": 80,
+      "actorId": "ghost-01",
+      "action": "PhaseShift",
+      "dirX": 1.0,
+      "dirZ": 0.25
+    },
+    {
+      "tick": 110,
+      "actorId": "inv-01",
+      "action": "EMPPulse",
+      "dirX": 0.0,
+      "dirZ": 0.0
+    },
+    {
+      "tick": 140,
+      "actorId": "ghost-01",
+      "action": "Decoy",
+      "dirX": 0.0,
+      "dirZ": -1.0
+    }
+  ],
+  "forensicLog": [
+    {
+      "seq": 0,
+      "tick": 0,
+      "actorId": "ghost-01",
+      "eventType": "SPAWN",
+      "payload": "pos=(-8000,0);role=Ghost",
+      "prevHash": "792bebea785021b9fd8e862b0c254655154847fd5b6fe45cdac42d6d22b50a97",
+      "hash": "aa70113bb0877b0f4bfbafbb40a6e69df74f7bace005d7915a69b3729f7662bc"
+    },
+    {
+      "seq": 1,
+      "tick": 20,
+      "actorId": "ghost-01",
+      "eventType": "ACTION",
+      "payload": "Move(1000,0)",
+      "prevHash": "aa70113bb0877b0f4bfbafbb40a6e69df74f7bace005d7915a69b3729f7662bc",
+      "hash": "a84d016262a6857c8b3b3a678f6cf067567724a71289f1a1eced22ba56e7fc8e"
+    },
+    {
+      "seq": 2,
+      "tick": 45,
+      "actorId": "inv-01",
+      "eventType": "ACTION",
+      "payload": "Shield(1)",
+      "prevHash": "a84d016262a6857c8b3b3a678f6cf067567724a71289f1a1eced22ba56e7fc8e",
+      "hash": "f1e3ee47a8e649eec6f2465fa292e34f4f2a9277b18a50b888b15f9e97de45ff"
+    },
+    {
+      "seq": 3,
+      "tick": 80,
+      "actorId": "ghost-01",
+      "eventType": "ACTION",
+      "payload": "PhaseShift(9999,0);TAMPERED",
+      "prevHash": "f1e3ee47a8e649eec6f2465fa292e34f4f2a9277b18a50b888b15f9e97de45ff",
+      "hash": "5738f6bc3af530d1d43a87c5b734ebbe6453dfce1efac58dde3480fb36b444ea"
+    },
+    {
+      "seq": 4,
+      "tick": 110,
+      "actorId": "inv-01",
+      "eventType": "ACTION",
+      "payload": "EMPPulse(0,0)",
+      "prevHash": "5738f6bc3af530d1d43a87c5b734ebbe6453dfce1efac58dde3480fb36b444ea",
+      "hash": "bf0dbc202c90509fd006edf11f4469db44037af7df3280b491ca3f41b793ebdf"
+    },
+    {
+      "seq": 5,
+      "tick": 160,
+      "actorId": "ghost-01",
+      "eventType": "CORE_PROXIMITY",
+      "payload": "dist=1100mm",
+      "prevHash": "bf0dbc202c90509fd006edf11f4469db44037af7df3280b491ca3f41b793ebdf",
+      "hash": "f05fca9984d8b43b4ea414ded1c8f5c01df370dfe97d346e14804f88b582191b"
+    }
+  ]
+}

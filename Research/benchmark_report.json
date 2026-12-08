@@ -1,0 +1,40 @@
+{
+  "scenarioId": "breach_01",
+  "tamperCheck": {
+    "expectedFirstTamperedSeq": 3,
+    "observedFirstTamperedSeq": 3,
+    "chainRootHash": "f1e3ee47a8e649eec6f2465fa292e34f4f2a9277b18a50b888b15f9e97de45ff"
+  },
+  "cleanChainCheck": {
+    "isValid": true,
+    "verifiedEntries": 6
+  },
+  "engineAWeb": {
+    "totalTicks": 200,
+    "integrityMilli": 41000,
+    "interceptCount": 1,
+    "coreOutcome": "Corrupted",
+    "finalStateHash": "ba470306a39689b31fe476fbfa5c3ec9095ace7ff7f81485c88f541f6e2d46f1",
+    "verifyTiming": {
+      "runs": 20,
+      "avgMs": 1.6511,
+      "minMs": 0.1347,
+      "maxMs": 28.2513
+    },
+    "simTiming": {
+      "runs": 20,
+      "avgMs": 1.1361,
+      "minMs": 0.2918,
+      "maxMs": 7.6478
+    }
+  },
+  "schemaCheck": {
+    "ok": true,
+    "missing": [],
+    "extra": [],
+    "validHashes": true
+  },
+  "unityComparison": {
+    "available": false
+  }
+}

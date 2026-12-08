@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chrono-blackbox.local/schemas/relic_seed.schema.json",
+  "title": "ChronoBlackbox Relic Seed",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "seedId",
+    "scenarioId",
+    "exportedUtc",
+    "tickRateHz",
+    "totalTicks",
+    "rngSeed",
+    "timelineIntegrityScore",
+    "hashChainValid",
+    "finalStateHash",
+    "chainRootHash",
+    "coreOutcome",
+    "interceptCount",
+    "keyframes",
+    "forensicSummary",
+    "forensicLog"
+  ],
+  "properties": {
+    "schemaVersion": { "type": "string", "const": "1.0.0" },
+    "seedId": { "type": "string", "minLength": 1 },
+    "scenarioId": { "type": "string", "minLength": 1 },
+    "exportedUtc": { "type": "string", "format": "date-time" },
+    "tickRateHz": { "type": "integer", "const": 20 },
+    "totalTicks": { "type": "integer", "const": 200 },
+    "rngSeed": { "type": "integer" },
+    "timelineIntegrityScore": { "type": "number", "minimum": 0, "maximum": 1 },
+    "hashChainValid": { "type": "boolean" },
+    "finalStateHash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "chainRootHash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "coreOutcome": { "type": "string", "enum": ["Secured", "Breached", "Corrupted"] },
+    "interceptCount": { "type": "integer", "minimum": 0 },
+    "keyframes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["tick", "actorId", "x", "z", "activeAction", "stateFlags"],
+        "properties": {
+          "tick": { "type": "integer", "minimum": 0, "maximum": 200 },
+          "actorId": { "type": "string", "minLength": 1 },
+          "x": { "type": "number" },
+          "z": { "type": "number" },
+          "activeAction": { "type": "string" },
+          "stateFlags": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "forensicSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["totalEntries", "verifiedEntries", "firstTamperedSeq"],
+      "properties": {
+        "totalEntries": { "type": "integer", "minimum": 0 },
+        "verifiedEntries": { "type": "integer", "minimum": 0 },
+        "firstTamperedSeq": { "type": "integer", "minimum": -1 }
+      }
+    },
+    "forensicLog": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["seq", "tick", "actorId", "eventType", "payload", "prevHash", "hash"],
+        "properties": {
+          "seq": { "type": "integer", "minimum": 0 },
+          "tick": { "type": "integer", "minimum": 0, "maximum": 200 },
+          "actorId": { "type": "string" },
+          "eventType": { "type": "string", "minLength": 1 },
+          "payload": { "type": "string" },
+          "prevHash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+        }
+      }
+    }
+  }
+}

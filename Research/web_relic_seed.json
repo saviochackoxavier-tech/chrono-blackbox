@@ -1,0 +1,4878 @@
+{
+  "schemaVersion": "1.0.0",
+  "seedId": "breach_01-133742",
+  "scenarioId": "breach_01",
+  "exportedUtc": "2026-12-08T00:00:00Z",
+  "tickRateHz": 20,
+  "totalTicks": 200,
+  "rngSeed": 133742,
+  "timelineIntegrityScore": 0.41,
+  "hashChainValid": false,
+  "finalStateHash": "ba470306a39689b31fe476fbfa5c3ec9095ace7ff7f81485c88f541f6e2d46f1",
+  "chainRootHash": "f1e3ee47a8e649eec6f2465fa292e34f4f2a9277b18a50b888b15f9e97de45ff",
+  "coreOutcome": "Corrupted",
+  "interceptCount": 1,
+  "keyframes": [
+    {
+      "tick": 0,
+      "actorId": "inv-01",
+      "x": -2,
+      "z": 0,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 0,
+      "actorId": "ghost-01",
+      "x": -7.775,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 0,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 1,
+      "actorId": "inv-01",
+      "x": -2,
+      "z": 0,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 1,
+      "actorId": "ghost-01",
+      "x": -7.55,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 1,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 2,
+      "actorId": "inv-01",
+      "x": -2,
+      "z": 0,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 2,
+      "actorId": "ghost-01",
+      "x": -7.325,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 2,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 3,
+      "actorId": "inv-01",
+      "x": -2,
+      "z": 0,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 3,
+      "actorId": "ghost-01",
+      "x": -7.1,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 3,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 4,
+      "actorId": "inv-01",
+      "x": -2,
+      "z": 0,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 4,
+      "actorId": "ghost-01",
+      "x": -6.875,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 4,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 5,
+      "actorId": "inv-01",
+      "x": -2,
+      "z": 0,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 5,
+      "actorId": "ghost-01",
+      "x": -6.65,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 5,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 6,
+      "actorId": "inv-01",
+      "x": -2,
+      "z": 0,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 6,
+      "actorId": "ghost-01",
+      "x": -6.425,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 6,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 7,
+      "actorId": "inv-01",
+      "x": -2,
+      "z": 0,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 7,
+      "actorId": "ghost-01",
+      "x": -6.2,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 7,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 8,
+      "actorId": "inv-01",
+      "x": -2,
+      "z": 0,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 8,
+      "actorId": "ghost-01",
+      "x": -5.975,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 8,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 9,
+      "actorId": "inv-01",
+      "x": -2,
+      "z": 0,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 9,
+      "actorId": "ghost-01",
+      "x": -5.75,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 9,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 10,
+      "actorId": "inv-01",
+      "x": -2,
+      "z": 0,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 10,
+      "actorId": "ghost-01",
+      "x": -5.525,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 10,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 11,
+      "actorId": "inv-01",
+      "x": -2,
+      "z": 0,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 11,
+      "actorId": "ghost-01",
+      "x": -5.3,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 11,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 12,
+      "actorId": "inv-01",
+      "x": -2,
+      "z": 0,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 12,
+      "actorId": "ghost-01",
+      "x": -5.075,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 12,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 13,
+      "actorId": "inv-01",
+      "x": -2,
+      "z": 0,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 13,
+      "actorId": "ghost-01",
+      "x": -4.85,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 13,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 14,
+      "actorId": "inv-01",
+      "x": -2,
+      "z": 0,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 14,
+      "actorId": "ghost-01",
+      "x": -4.625,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 14,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 15,
+      "actorId": "inv-01",
+      "x": -2,
+      "z": 0,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 15,
+      "actorId": "ghost-01",
+      "x": -4.4,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 15,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 16,
+      "actorId": "inv-01",
+      "x": -2,
+      "z": 0,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 16,
+      "actorId": "ghost-01",
+      "x": -4.175,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 16,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 17,
+      "actorId": "inv-01",
+      "x": -2,
+      "z": 0,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 17,
+      "actorId": "ghost-01",
+      "x": -3.95,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 17,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 18,
+      "actorId": "inv-01",
+      "x": -2,
+      "z": 0,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 18,
+      "actorId": "ghost-01",
+      "x": -3.725,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 18,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 19,
+      "actorId": "inv-01",
+      "x": -2,
+      "z": 0,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 19,
+      "actorId": "ghost-01",
+      "x": -3.5,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 19,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 20,
+      "actorId": "inv-01",
+      "x": -2.2,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 20,
+      "actorId": "ghost-01",
+      "x": -3.275,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 20,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 21,
+      "actorId": "inv-01",
+      "x": -2.4,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 21,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 21,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 22,
+      "actorId": "inv-01",
+      "x": -2.6,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 22,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 22,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 23,
+      "actorId": "inv-01",
+      "x": -2.8,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 23,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 23,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 24,
+      "actorId": "inv-01",
+      "x": -3,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 24,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 24,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 25,
+      "actorId": "inv-01",
+      "x": -3.2,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 25,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 25,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 26,
+      "actorId": "inv-01",
+      "x": -3.4,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 26,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 26,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 27,
+      "actorId": "inv-01",
+      "x": -3.6,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 27,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 27,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 28,
+      "actorId": "inv-01",
+      "x": -3.8,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 28,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 28,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 29,
+      "actorId": "inv-01",
+      "x": -4,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 29,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 29,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 30,
+      "actorId": "inv-01",
+      "x": -4.2,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 30,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 30,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 31,
+      "actorId": "inv-01",
+      "x": -4.4,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 31,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 31,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 32,
+      "actorId": "inv-01",
+      "x": -4.6,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 32,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 32,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 33,
+      "actorId": "inv-01",
+      "x": -4.8,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 33,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 33,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 34,
+      "actorId": "inv-01",
+      "x": -5,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 34,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 34,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 35,
+      "actorId": "inv-01",
+      "x": -5.2,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 35,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 35,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 36,
+      "actorId": "inv-01",
+      "x": -5.4,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 36,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 36,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 37,
+      "actorId": "inv-01",
+      "x": -5.6,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 37,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 37,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 38,
+      "actorId": "inv-01",
+      "x": -5.8,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 38,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 38,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 39,
+      "actorId": "inv-01",
+      "x": -6,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 39,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 39,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 40,
+      "actorId": "inv-01",
+      "x": -6.2,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 40,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 40,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 41,
+      "actorId": "inv-01",
+      "x": -6.4,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 41,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 41,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 42,
+      "actorId": "inv-01",
+      "x": -6.6,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 42,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 42,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 43,
+      "actorId": "inv-01",
+      "x": -6.8,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 43,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 43,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 44,
+      "actorId": "inv-01",
+      "x": -7,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 0
+    },
+    {
+      "tick": 44,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 44,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 45,
+      "actorId": "inv-01",
+      "x": -7.2,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 45,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 45,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 46,
+      "actorId": "inv-01",
+      "x": -7.4,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 46,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 46,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 47,
+      "actorId": "inv-01",
+      "x": -7.6,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 47,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 47,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 48,
+      "actorId": "inv-01",
+      "x": -7.8,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 48,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 48,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 49,
+      "actorId": "inv-01",
+      "x": -8,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 49,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 49,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 50,
+      "actorId": "inv-01",
+      "x": -8.2,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 50,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 50,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 51,
+      "actorId": "inv-01",
+      "x": -8.4,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 51,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 51,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 52,
+      "actorId": "inv-01",
+      "x": -8.6,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 52,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 52,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 53,
+      "actorId": "inv-01",
+      "x": -8.8,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 53,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 53,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 54,
+      "actorId": "inv-01",
+      "x": -9,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 54,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 54,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 55,
+      "actorId": "inv-01",
+      "x": -9.2,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 55,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 55,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 56,
+      "actorId": "inv-01",
+      "x": -9.4,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 56,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 56,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 57,
+      "actorId": "inv-01",
+      "x": -9.6,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 57,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 57,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 58,
+      "actorId": "inv-01",
+      "x": -9.8,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 58,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 58,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 59,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 59,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 59,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 60,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 60,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 60,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 61,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 61,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 61,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 62,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 62,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 62,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 63,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 63,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 63,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 64,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 64,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 64,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 65,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 65,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 65,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 66,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 66,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 66,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 67,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 67,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 67,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 68,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 68,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 68,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 69,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 69,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 69,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 70,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 70,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 70,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 71,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 71,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 71,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 72,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 72,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 72,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 73,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 2
+    },
+    {
+      "tick": 73,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 73,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 74,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 74,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 74,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 75,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 75,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 75,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 76,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 76,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 76,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 77,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 77,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 77,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 78,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 78,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 78,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 79,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 79,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 79,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 80,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 80,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 80,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 81,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 81,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 81,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 82,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 82,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 82,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 83,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 83,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 83,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 84,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 84,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 84,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 85,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 85,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 85,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 86,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 86,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 86,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 87,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 87,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 87,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 88,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 88,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 88,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 89,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 89,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 89,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 90,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 90,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 90,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 91,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 91,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 91,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 92,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 92,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 92,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 93,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 93,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 93,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 94,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 94,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 94,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 95,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 95,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 95,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 96,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 96,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 96,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 97,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 97,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 97,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 98,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 98,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 98,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 99,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 99,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 99,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 100,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 100,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 100,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 101,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 101,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 101,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 102,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 102,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 102,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 103,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 103,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 103,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 104,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 104,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 104,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 105,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 105,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 105,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 106,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 106,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 106,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 107,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 107,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 107,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 108,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 108,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 108,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 109,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "Shield",
+      "stateFlags": 0
+    },
+    {
+      "tick": 109,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 109,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 110,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 110,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 110,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 111,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 111,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 111,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 112,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 112,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 112,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 113,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 113,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 113,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 114,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 114,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 114,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 115,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 115,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 115,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 116,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 116,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 116,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 117,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 117,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 117,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 118,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 118,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 118,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 119,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 119,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 119,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 120,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 120,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 120,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 121,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 121,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 121,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 122,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 122,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 122,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 123,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 123,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 123,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 124,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 124,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 124,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 125,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 125,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 125,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 126,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 126,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 126,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 127,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 127,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 127,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 128,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 128,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 128,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 129,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 129,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 129,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 130,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 130,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 130,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 131,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 131,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 131,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 132,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 132,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 132,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 133,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 133,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 133,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 134,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 134,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 134,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 135,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 135,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 135,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 136,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 136,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 136,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 137,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 137,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 137,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 138,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 138,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 138,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 139,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 139,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 139,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 140,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 140,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 140,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 141,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 141,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 141,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 142,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 142,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 142,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 143,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 143,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 143,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 144,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 144,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 144,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 145,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 145,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 145,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 146,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 146,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 146,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 147,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 147,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 147,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 148,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 148,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 148,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 149,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 149,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 149,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 150,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 150,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 150,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 151,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 151,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 151,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 152,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 152,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 152,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 153,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 153,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 153,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 154,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 154,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 154,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 155,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 155,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 155,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 156,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 156,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 156,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 157,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 157,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 157,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 158,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 158,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 158,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 159,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 159,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 159,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 160,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 160,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 160,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 161,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 161,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 161,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 162,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 162,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 162,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 163,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 163,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 163,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 164,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 164,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 164,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 165,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 165,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 165,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 166,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 166,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 166,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 167,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 167,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 167,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 168,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 168,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 168,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 169,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 169,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 169,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 170,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 170,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 170,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 171,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 171,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 171,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 172,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 172,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 172,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 173,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 173,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 173,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 174,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 174,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 174,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 175,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 175,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 175,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 176,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 176,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 176,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 177,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 177,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 177,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 178,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 178,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 178,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 179,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 179,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 179,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 180,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 180,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 180,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 181,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 181,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 181,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 182,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 182,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 182,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 183,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 183,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 183,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 184,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 184,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 184,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 185,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 185,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 185,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 186,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 186,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 186,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 187,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 187,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 187,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 188,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 188,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 188,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 189,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 189,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 189,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 190,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 190,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 190,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 191,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 191,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 191,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 192,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 192,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 192,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 193,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 193,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 193,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 194,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 194,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 194,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 195,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 195,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 195,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 196,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 196,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 196,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 197,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 197,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 197,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 198,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 198,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 198,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    },
+    {
+      "tick": 199,
+      "actorId": "inv-01",
+      "x": -10,
+      "z": 0,
+      "activeAction": "EMPPulse",
+      "stateFlags": 0
+    },
+    {
+      "tick": 199,
+      "actorId": "ghost-01",
+      "x": -3.05,
+      "z": 0,
+      "activeAction": "Move",
+      "stateFlags": 8
+    },
+    {
+      "tick": 199,
+      "actorId": "sent-01",
+      "x": 3,
+      "z": 2.5,
+      "activeAction": "None",
+      "stateFlags": 0
+    }
+  ],
+  "forensicSummary": {
+    "totalEntries": 6,
+    "verifiedEntries": 3,
+    "firstTamperedSeq": 3
+  },
+  "forensicLog": [
+    {
+      "seq": 0,
+      "tick": 0,
+      "actorId": "ghost-01",
+      "eventType": "SPAWN",
+      "payload": "pos=(-8000,0);role=Ghost",
+      "prevHash": "792bebea785021b9fd8e862b0c254655154847fd5b6fe45cdac42d6d22b50a97",
+      "hash": "aa70113bb0877b0f4bfbafbb40a6e69df74f7bace005d7915a69b3729f7662bc"
+    },
+    {
+      "seq": 1,
+      "tick": 20,
+      "actorId": "ghost-01",
+      "eventType": "ACTION",
+      "payload": "Move(1000,0)",
+      "prevHash": "aa70113bb0877b0f4bfbafbb40a6e69df74f7bace005d7915a69b3729f7662bc",
+      "hash": "a84d016262a6857c8b3b3a678f6cf067567724a71289f1a1eced22ba56e7fc8e"
+    },
+    {
+      "seq": 2,
+      "tick": 45,
+      "actorId": "inv-01",
+      "eventType": "ACTION",
+      "payload": "Shield(1)",
+      "prevHash": "a84d016262a6857c8b3b3a678f6cf067567724a71289f1a1eced22ba56e7fc8e",
+      "hash": "f1e3ee47a8e649eec6f2465fa292e34f4f2a9277b18a50b888b15f9e97de45ff"
+    },
+    {
+      "seq": 3,
+      "tick": 80,
+      "actorId": "ghost-01",
+      "eventType": "ACTION",
+      "payload": "PhaseShift(9999,0);TAMPERED",
+      "prevHash": "f1e3ee47a8e649eec6f2465fa292e34f4f2a9277b18a50b888b15f9e97de45ff",
+      "hash": "5738f6bc3af530d1d43a87c5b734ebbe6453dfce1efac58dde3480fb36b444ea"
+    },
+    {
+      "seq": 4,
+      "tick": 110,
+      "actorId": "inv-01",
+      "eventType": "ACTION",
+      "payload": "EMPPulse(0,0)",
+      "prevHash": "5738f6bc3af530d1d43a87c5b734ebbe6453dfce1efac58dde3480fb36b444ea",
+      "hash": "bf0dbc202c90509fd006edf11f4469db44037af7df3280b491ca3f41b793ebdf"
+    },
+    {
+      "seq": 5,
+      "tick": 160,
+      "actorId": "ghost-01",
+      "eventType": "CORE_PROXIMITY",
+      "payload": "dist=1100mm",
+      "prevHash": "bf0dbc202c90509fd006edf11f4469db44037af7df3280b491ca3f41b793ebdf",
+      "hash": "f05fca9984d8b43b4ea414ded1c8f5c01df370dfe97d346e14804f88b582191b"
+    }
+  ]
+}

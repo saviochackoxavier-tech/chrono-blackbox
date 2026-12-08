@@ -1,0 +1,12 @@
+{
+  "name": "chrono-blackbox",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dual-engine deterministic forensic simulator and SHA-256 log-chain verifier.",
+  "license": "MIT",
+  "scripts": {
+    "benchmark": "node Research/parity_benchmark.js",
+    "serve": "python -m http.server 8080 --bind 127.0.0.1"
+  }
+}
